@@ -83,6 +83,11 @@ args = ["--offline", "--no-progress", "--persona=auditor"]
 src_dirs = ["doc"]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_dirs = ["doc"]
+src_files = ["README.md"]
+
 # ─── c / c++ ─────────────────────────────────────────────────────────────────
 
 # One kernel module (src/Kbuild links every file into kcpp.ko): a single run over all of it.
